@@ -19,3 +19,9 @@ print(name, "is", age, "years old and", height, "feet tall\n\n")
 
 phonenumber = "+49 (176) 123-4567"
 print(phonenumber.replace("+", "").replace("(", "").replace(")", "").replace("-", "").replace(" ", ""))
+
+
+#Clean this one later 
+text = "968-Maria, ( D@t@ Engineer );; 27y  "
+clean = text.replace("@", "a").replace(";", "").replace(")", "").replace("(", "").replace(",", "").split("-", 1)[1]
+
